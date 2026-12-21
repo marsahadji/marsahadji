@@ -36,7 +36,7 @@ This page shows what I've built and the range of roles I can fill, from code and
 | 🗄️ **Database Administrator** | 50+ MongoDB certifications. Replication, sharding, indexing, performance tuning, backup & recovery, and live SQL → NoSQL migrations with zero data loss. |
 | 📊 **Data Expert** | Data modeling, aggregation pipelines, analytics dashboards, data governance and open data. |
 | 👨🏾‍💻 **Full-Stack Developer** | Next.js 16, React 19, TypeScript, Node.js on the web; C/C++ and Qt on the desktop. |
-| ⚙️ **DevOps / Ops Manager** | I deploy and run production systems on whatever infrastructure and technology a client uses, and they keep running through power and network cuts. |
+| ⚙️ **DevOps / Ops Manager** | I deploy and run production systems on whatever infrastructure and technology a client uses, and they keep running through power cuts. |
 | 🧑🏾‍✈️ **Tech Lead / CTO** | Led a team of 21 (15 internal, 6 contractors) across software and building construction, mentored junior developers, and aligned product with investors. |
 | 🏗️ **Construction Project Lead** | Site supervision, coordination of tradespeople, quote consolidation, and structural design work such as concrete staircases and water-tower supports. |
 | 🎓 **Trainer & Writer** | Data training programs and technical publications. |
