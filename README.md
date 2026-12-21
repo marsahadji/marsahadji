@@ -49,7 +49,7 @@ This page shows what I've built and the range of roles I can fill, from code and
 
 <p align="center"><img src="assets/africahome.svg" width="100%" alt="AfricaHome / TogoHome: certified property listings across West Africa" /></p>
 
-<p align="center"><img src="assets/togoboissons.svg" width="100%" alt="TogoBoissons: ERP and point of sale for a drinks distribution depot" /></p>
+<p align="center"><img src="assets/togoboissons.svg" width="100%" alt="TogoBoissons (in development): ERP and point of sale for a drinks distribution depot" /></p>
 
 <p align="center"><img src="assets/more-projects.svg" width="100%" alt="More projects: FactuPro, NecroTogo, LYC Informatique, school management, PEN-Togo, Smart Agro Africa" /></p>
 
@@ -115,8 +115,8 @@ timeline
          : Managing Director
     2025 : CAFDO Open Data Champion
          : Ran the Neuractif AI community events behind the scenes
-    2026 : TogoBoissons, AfricaHome V4
-         : NotarIs (in development)
+    2026 : AfricaHome V4
+         : TogoBoissons and NotarIs (in development)
          : 50+ MongoDB certifications
          : Neuractif AI event, December
 ```
