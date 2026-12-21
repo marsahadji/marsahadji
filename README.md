@@ -114,10 +114,11 @@ timeline
     2022 : Co-founded CleanSoft Solutions as a company
          : Managing Director
     2025 : CAFDO Open Data Champion
-         : AI community events (Neuractif)
+         : Ran the Neuractif AI community events behind the scenes
     2026 : TogoBoissons, AfricaHome V4
          : NotarIs (in development)
          : 50+ MongoDB certifications
+         : Neuractif AI event, December
 ```
 
 ---
@@ -126,7 +127,7 @@ timeline
 
 - 📝 **Writing**: essays on open data, data governance and African digital sovereignty on [Substack](https://substack.com/@marsahadji).
 - 🎓 **Teaching**: I design data-analysis training programs, and I mentor computer science and IT students, junior developers and interns as they build their skills in technology. I'm also building a data course, in progress, for people both inside and outside tech: what data is, data analysis, open data, and what data can do today.
-- 🎤 **Community**: organizer and panelist at AI events in Lomé.
+- 🎤 **Community**: I run the Neuractif AI community events in Lomé from behind the scenes, making every part of each event happen (2025, and again in December 2026).
 - 🗣️ **Languages**: French & Ewe (native), English (C1).
 
 ---
