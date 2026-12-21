@@ -3,7 +3,7 @@
 </h1>
 
 <p align="center">
-  <samp>Software Architect · Data Expert · DBA · Ops · Builder · Founder of CleanSoft Solutions</samp>
+  <samp>Software Architect · Tech Lead · Data Expert · DBA · Ops Manager · Construction Project Lead · Founder of CleanSoft Solutions</samp>
 </p>
 
 <p align="center">
