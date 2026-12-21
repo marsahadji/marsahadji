@@ -125,7 +125,7 @@ timeline
 ## ✍️ Beyond code
 
 - 📝 **Writing**: essays on open data, data governance and African digital sovereignty on [Substack](https://substack.com/@marsahadji).
-- 🎓 **Teaching**: I design data-analysis training programs and mentor junior developers and interns.
+- 🎓 **Teaching**: I design data-analysis training programs, and I mentor computer science and IT students, junior developers and interns as they build their skills in technology.
 - 🎤 **Community**: organizer and panelist at AI events in Lomé.
 - 🗣️ **Languages**: French & Ewe (native), English (C1/C2).
 
