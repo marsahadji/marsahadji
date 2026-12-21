@@ -64,7 +64,7 @@ Before the web, I built desktop business software in **C++ and Qt** for local bu
 - **MongoDB**: 50+ official certifications covering schema design, aggregation pipelines, indexing, replication, sharding, cluster performance, Vector Search & RAG
 - **SQL**: PostgreSQL, MariaDB/MySQL, SQLite, SQL Server, Oracle (legacy). including a live SQL → MongoDB migration with zero data loss
 - **Open data**: alumnus of the CAFDO Open Data Champions Network; certified training "Data and Innovation for Development" (2025)
-- **Self-hosting**: my own VPS running **Coolify**, which hosts several production sites with external MongoDB and S3 storage
+- **Self-hosting**: my own server, which hosts several production sites with external MongoDB and S3 storage
 
 ---
 
@@ -87,15 +87,12 @@ Before the web, I built desktop business software in **C++ and Qt** for local bu
   <img src="https://img.shields.io/badge/Ruby-CC342D?style=for-the-badge&logo=ruby&logoColor=white" />
 </p>
 
-**Data & infrastructure**
+**Databases**
 
 <p>
   <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white" />
   <img src="https://img.shields.io/badge/MariaDB-003545?style=for-the-badge&logo=mariadb&logoColor=white" />
   <img src="https://img.shields.io/badge/SQLite-003B57?style=for-the-badge&logo=sqlite&logoColor=white" />
-  <img src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white" />
-  <img src="https://img.shields.io/badge/Coolify-6B16ED?style=for-the-badge&logoColor=white" />
-  <img src="https://img.shields.io/badge/Ubuntu-E95420?style=for-the-badge&logo=ubuntu&logoColor=white" />
 </p>
 
 **Currently learning**: Power BI · AVEVA PI
