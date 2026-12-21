@@ -22,7 +22,7 @@
 
 ## 🧭 Who I am, in one paragraph
 
-I started in **C/C++ and Qt**, writing desktop software where every byte of memory mattered. Since then I've built and run production systems for distributors, notaries, real-estate platforms, schools and associations in Togo and the region. I've led a team of 21 and migrated a live platform from SQL to MongoDB without losing a single record. These days I hold **50+ MongoDB certifications**, build on **Next.js 16 / React 19 / TypeScript**, and write about **open data and African digital sovereignty**. Away from the keyboard, I also lead building construction projects, from structural design to site supervision.
+I started in **C/C++ and Qt**, writing desktop software where every byte of memory mattered. Since then I've built production systems for distributors, schools and associations in Togo, and I still build and run real-estate platforms across West Africa. I've led a team of 21 and migrated a live platform from SQL to MongoDB without losing a single record. These days I hold **50+ MongoDB certifications**, build on **Next.js 16 / React 19 / TypeScript**, and write about **open data and African digital sovereignty**. Away from the keyboard, I also lead building construction projects, from structural design to site supervision.
 
 This page shows what I've built and the range of roles I can fill, from code and databases to operations and construction sites.
 
@@ -45,7 +45,7 @@ This page shows what I've built and the range of roles I can fill, from code and
 
 ## 🏗️ What I've built, and who it serves
 
-<p align="center"><img src="assets/notaris.svg" width="100%" alt="NotarIs: notary case management, from first visit to signed deed" /></p>
+<p align="center"><img src="assets/notaris.svg" width="100%" alt="NotarIs (in development): notary case management, from first visit to signed deed" /></p>
 
 <p align="center"><img src="assets/africahome.svg" width="100%" alt="AfricaHome / TogoHome: certified property listings across West Africa" /></p>
 
@@ -126,7 +126,8 @@ timeline
     2022 : Founded CleanSoft Solutions
     2025 : CAFDO Open Data Champion
          : AI community events (Neuractif)
-    2026 : NotarIs, TogoBoissons, AfricaHome V4
+    2026 : TogoBoissons, AfricaHome V4
+         : NotarIs (in development)
          : 50+ MongoDB certifications
 ```
 
