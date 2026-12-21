@@ -39,7 +39,7 @@ This page shows what I've built and the range of roles I can fill, from code and
 | ⚙️ **DevOps / Ops Manager** | Self-hosted VPS infrastructure (Coolify, Docker, Ubuntu), deployments, monitoring, high availability, and systems that keep running through power and network cuts. |
 | 🧑🏾‍✈️ **Tech Lead / CTO** | Led a team of 21 (15 internal, 6 contractors), mentored junior developers, and aligned product with investors. |
 | 🏗️ **Construction Project Lead** | Site supervision, coordination of tradespeople, quote consolidation, and structural design work such as concrete staircases and water-tower supports. |
-| 🎓 **Trainer & Writer** | Data training programs, technical publications, and a practical guide to OHADA business law. |
+| 🎓 **Trainer & Writer** | Data training programs and technical publications. |
 
 ---
 
@@ -134,7 +134,7 @@ timeline
 
 ## ✍️ Beyond code
 
-- 📝 **Writing**: essays on open data, data governance and African digital sovereignty on [Substack](https://substack.com/@marsahadji). Author of *Au-delà du CFE*, a practical guide to OHADA business law (2026).
+- 📝 **Writing**: essays on open data, data governance and African digital sovereignty on [Substack](https://substack.com/@marsahadji).
 - 🎓 **Teaching**: I design data-analysis training programs and mentor junior developers and interns.
 - 🎤 **Community**: organizer and panelist at AI events in Lomé.
 - 🗣️ **Languages**: French & Ewe (native), English (C1/C2).
