@@ -22,7 +22,7 @@
 
 ## 🧭 Who I am, in one paragraph
 
-I started in **C/C++ and Qt**, writing desktop software where every byte of memory mattered. Since then I've built production systems for distributors, schools and associations in Togo, and I still build and run real-estate platforms across West Africa. I've led a team of 21 and migrated a live platform from SQL to MongoDB without losing a single record. These days I hold **50+ MongoDB certifications**, build on **Next.js 16 / React 19 / TypeScript**, and write about **open data and African digital sovereignty**. Away from the keyboard, I also lead building construction projects, from structural design to site supervision.
+I started in **C/C++ and Qt**, writing desktop software where every byte of memory mattered. Since then I've built production systems for distributors, schools and associations in Togo, and I still build and run real-estate platforms across West Africa. I've led a team of 21 across my software and construction work, and migrated a live platform from SQL to MongoDB without losing a single record. These days I hold **50+ MongoDB certifications**, build on **Next.js 16 / React 19 / TypeScript**, and write about **open data and African digital sovereignty**. Away from the keyboard, I also lead building construction projects, from structural design to site supervision.
 
 This page shows what I've built and the range of roles I can fill, from code and databases to operations and construction sites.
 
@@ -37,7 +37,7 @@ This page shows what I've built and the range of roles I can fill, from code and
 | 📊 **Data Expert** | Data modeling, aggregation pipelines, analytics dashboards, data governance and open data. |
 | 👨🏾‍💻 **Full-Stack Developer** | Next.js 16, React 19, TypeScript, Node.js on the web; C/C++ and Qt on the desktop. |
 | ⚙️ **DevOps / Ops Manager** | Self-hosted VPS infrastructure (Coolify, Docker, Ubuntu), deployments, monitoring, high availability, and systems that keep running through power and network cuts. |
-| 🧑🏾‍✈️ **Tech Lead / CTO** | Led a team of 21 (15 internal, 6 contractors), mentored junior developers, and aligned product with investors. |
+| 🧑🏾‍✈️ **Tech Lead / CTO** | Led a team of 21 (15 internal, 6 contractors) across software and building construction, mentored junior developers, and aligned product with investors. |
 | 🏗️ **Construction Project Lead** | Site supervision, coordination of tradespeople, quote consolidation, and structural design work such as concrete staircases and water-tower supports. |
 | 🎓 **Trainer & Writer** | Data training programs and technical publications. |
 
