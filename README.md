@@ -3,7 +3,7 @@
 </h1>
 
 <p align="center">
-  <samp>Software Architect · Tech Lead · Data Expert · DBA · Ops Manager · Construction Project Lead · Founder of CleanSoft Solutions</samp>
+  <samp>Software Architect · Tech Lead · Data Expert · DBA · Ops Manager · Construction Project Lead · Co-founder & Managing Director of CleanSoft Solutions</samp>
 </p>
 
 <p align="center">
@@ -107,10 +107,12 @@ timeline
          : Software, networks LAN/WAN
     2016 : Independent systems developer
          : C/C++ & Qt desktop business software
+    2017 : Started the CleanSoft Solutions project
     2019 : CTO of TogoHome
          : Independent architect & consultant
     2020 : Technical writer & data trainer
-    2022 : Founded CleanSoft Solutions
+    2022 : Co-founded CleanSoft Solutions as a company
+         : Managing Director
     2025 : CAFDO Open Data Champion
          : AI community events (Neuractif)
     2026 : TogoBoissons, AfricaHome V4
@@ -125,7 +127,7 @@ timeline
 - 📝 **Writing**: essays on open data, data governance and African digital sovereignty on [Substack](https://substack.com/@marsahadji).
 - 🎓 **Teaching**: I design data-analysis training programs, and I mentor computer science and IT students, junior developers and interns as they build their skills in technology. I'm also building a data course, in progress, for people both inside and outside tech: what data is, data analysis, open data, and what data can do today.
 - 🎤 **Community**: organizer and panelist at AI events in Lomé.
-- 🗣️ **Languages**: French & Ewe (native), English (C1/C2).
+- 🗣️ **Languages**: French & Ewe (native), English (C1).
 
 ---
 
