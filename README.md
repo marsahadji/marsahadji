@@ -51,7 +51,9 @@ This page shows what I've built and the range of roles I can fill, from code and
 
 <p align="center"><img src="assets/togoboissons.svg" width="100%" alt="TogoBoissons (in development): ERP and point of sale for a drinks distribution depot" /></p>
 
-<p align="center"><img src="assets/more-projects.svg" width="100%" alt="More projects: FactuPro, NecroTogo, LYC Informatique, school management, PEN-Togo, Smart Agro Africa" /></p>
+<p align="center"><img src="assets/more-projects.svg" width="100%" alt="More projects: FactuPro, NecroTogo and LYC Informatique (in development), school management (paused), PEN-Togo and Smart Agro Africa (live)" /></p>
+
+<p align="center"><samp>Also live: Festival des Saveurs Nordiques</samp></p>
 
 ### From the metal up: [cpp-qt-css_library](https://github.com/marsahadji/cpp-qt-css_library)
 
