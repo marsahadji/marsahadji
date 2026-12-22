@@ -22,7 +22,7 @@
 
 ## 🧭 Who I am, in one paragraph
 
-I started in **C/C++ and Qt**, writing desktop software where every byte of memory mattered. Since then I've built production systems for schools and associations in Togo, and I still build and run real-estate platforms across West Africa. I've led a team of 21 across my software and construction work, and migrated a live platform from SQL to MongoDB without losing a single record. These days I hold **50+ MongoDB certifications**, build on **Next.js 16 / React 19 / TypeScript**, and write about **open data and African digital sovereignty**. Away from the keyboard, I also lead building construction projects, from structural design to site supervision.
+I started in **C/C++ and Qt**, writing desktop software where every byte of memory mattered. Since then I've built production systems for schools and associations in Togo, and I still build and run real-estate platforms across West Africa. I've led a team of 21 across my software and construction work, and migrated a live platform from SQL to MongoDB without losing a single record. These days I hold **50+ MongoDB certifications**, build full-stack web apps across **Next.js, Laravel, Spring and Ruby on Rails**, and write about **open data and African digital sovereignty**. Away from the keyboard, I also lead building construction projects, from structural design to site supervision.
 
 This page shows what I've built and the range of roles I can fill, from code and databases to operations and construction sites.
 
@@ -35,7 +35,7 @@ This page shows what I've built and the range of roles I can fill, from code and
 | 🏛️ **Software Architect** | End-to-end system design: multi-tenant SaaS, ERPs, marketplaces, multi-country platforms. Took a production platform from V1 to V4. |
 | 🗄️ **Database Administrator** | 50+ MongoDB certifications. Replication, sharding, indexing, performance tuning, backup & recovery, and live SQL → NoSQL migrations with zero data loss. |
 | 📊 **Data Expert** | Data modeling, aggregation pipelines, analytics dashboards, data governance and open data. |
-| 👨🏾‍💻 **Full-Stack Developer** | Next.js 16, React 19, TypeScript, Node.js on the web; C/C++ and Qt on the desktop. |
+| 👨🏾‍💻 **Full-Stack Developer** | Web apps from front to back, in whatever stack a project calls for: Next.js, React and TypeScript, Node.js, PHP and Laravel, Java and Spring, Ruby on Rails. C/C++ and Qt on the desktop. |
 | ⚙️ **DevOps / Ops Manager** | I deploy and run production systems on whatever infrastructure and technology a client uses, and they keep running through power cuts. |
 | 🧑🏾‍✈️ **Tech Lead / CTO** | Led a team of 21 (15 internal, 6 contractors) across software and building construction, mentored junior developers, and aligned product with investors. |
 | 🏗️ **Construction Project Lead** | Site supervision, coordination of tradespeople, quote consolidation, and structural design work such as concrete staircases and water-tower supports. |
@@ -74,7 +74,7 @@ Before the web, I built desktop business software in **C++ and Qt** for local bu
 
 **What sets me apart**: deep MongoDB expertise (50+ certifications), end-to-end system architecture, and a live SQL → MongoDB migration with zero data loss.
 
-**Today's stack**: Next.js 16 · React 19 · TypeScript · Node.js · MongoDB
+**Web stacks**: Next.js · React · TypeScript · Node.js · PHP / Laravel · Java / Spring · Ruby on Rails · MongoDB
 
 **Systems & roots**
 
